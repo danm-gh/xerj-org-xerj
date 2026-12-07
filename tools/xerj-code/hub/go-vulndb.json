@@ -1,12 +1,12 @@
 {
- "corpus": "go-vulndb",
+ "corpus": "go-vulndb","pin_date":"2026-12-07",
  "cloned_at": "2026-10-05T02:00:00Z",
  "repos": [
   {
    "repo": "corpus-go-vulndb-osv",
    "url": "https://github.com/golang/vulndb",
    "licence": "BSD-3-Clause",
-   "sha": "5cd8418cf9c867d344fda07a73ea844b0f34bca2",
+   "sha": "c8b90fd56ef6e6e3b3f787985e125b4a3d784360",
    "files": 4577,
    "bytes": 4249312,
    "review": {
